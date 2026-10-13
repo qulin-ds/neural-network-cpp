@@ -1,0 +1,60 @@
+# === Скомпилированные файлы ===
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Python bindings (compiled modules)
+*.pyd
+*.so
+*.dll
+
+# === Временные файлы компилятора ===
+*.idb
+*.iobj
+*.rsp
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# === Папка сборки (рекомендуется!) ===
+build/
+Build/
+out/
+Testing/
+
+# === VS Code ===
+.vscode/
+*.code-workspace
+
+# === Другие IDE ===
+.idea/
+*.swp
+*.swo
+*~
+
+# === Системные файлы ===
+.DS_Store
+Thumbs.db
+
+# === Логи и результаты ===
+*.log
+# Игнорировать results в корне проекта
+/results/
+
+# Но НЕ игнорировать results внутри scripts/
+!/scripts/results/
+
+.thirdparty/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.local
+node_modules/
+build/
+*.log
